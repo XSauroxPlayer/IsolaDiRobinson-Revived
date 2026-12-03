@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![The beach, full screen at 1920x1440](docs/screenshot.png)
 
 **L'isola di Robinson** (Nikita, 2000), the Italian edition of the Russian adventure game *New Robinson*, running
@@ -88,3 +90,7 @@ It refuses to start while `Roby.exe` is running. Environment variables read by `
 
 The code in this repository is under the [MIT License](LICENSE). L'isola di Robinson and its data belong to their
 rights holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

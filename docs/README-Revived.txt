@@ -1,5 +1,6 @@
 ﻿L'ISOLA DI ROBINSON - REVIVED
 https://github.com/XSauroxPlayer/IsolaDiRobinson-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 L'isola di Robinson (New Robinson, Nikita, 2000), Italian edition, for Windows 10 and 11.
 No installation and no CD needed: run Robinson.exe.

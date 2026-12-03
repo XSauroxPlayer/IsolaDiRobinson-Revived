@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![La spiaggia, a schermo intero a 1920x1440](docs/screenshot.png)
 
 **L'isola di Robinson** (Nikita, 2000), l'edizione italiana dell'avventura russa *New Robinson*, su Windows 10 e
@@ -91,3 +93,7 @@ Non parte se `Roby.exe` è già in esecuzione. Variabili d'ambiente lette da `dd
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE). L'isola di Robinson e i suoi dati appartengono ai
 rispettivi titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).
